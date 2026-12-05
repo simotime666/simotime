@@ -6,7 +6,7 @@ int Block_cur(const char* srcfile, int pronum)
 	int fd = open(srcfile, O_RDONLY);
 	if(fd < 0)
 	{
-		perror("open srcfile error\n");
+		printf("open srcfile error\n");
 		return -1;
 	}
 	//获取文件大小
